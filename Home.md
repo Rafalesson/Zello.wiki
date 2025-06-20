@@ -1,4 +1,4 @@
-# Bem-vindo à Wiki do Zello!
+# Bem-vindo à Wiki da Zello!
 
 ## Visão Geral
 
